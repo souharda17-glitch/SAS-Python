@@ -28,32 +28,7 @@ print(f"Pièces de 1 : {pieces_1}")
 
 
 
-#total_en_dh = float(input("Total à payer en DH:"))
-#montant = float(input("Montant payé en DH:"))
 
-#calcul du reste
-#montant_a_rendre = montant - total_en_dh 
-
-#if montant_a_rendre < 0 :
-    #print(f"Montant insuffisant (il vous manque {-montant_a_rendre:.2f} DH)!!")
-#elif montant_a_rendre == 0 :
-    #print("Montant exact, aucune monnaie à rendre.")
-#else:
-    #print(f"Monnaie à rendre : {montant_a_rendre:.2f} DH")
-   
-# On garde la partie entière en DH pour les billets/pièces
-#reste = int(montant_a_rendre)
-#combien de billets de 50 et de 20, et combien de pièces de 10, 5, 2 et 1.
-#billets_et_pieces = [50, 20, 10, 5, 2, 1]
-#for val in billets_et_pieces:
-    #combien de billets ou pièces val a dans reste
-    #nb = reste // val
-    #pour mettre à jour le montant restant à décomposer pour la boucle suivante 
-    #reste = reste % val
-    #afficher les billets et pièces rendues
-    #if nb > 0:
-        #monnaie = "billet(s)" if val >= 20 else "pièce(s)"
-        #print(f"{nb} {monnaie} de {val} DH")
 
 
 
